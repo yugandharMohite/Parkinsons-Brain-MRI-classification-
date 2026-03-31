@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Dataset (large – not baked into image; mount via volume)
+dataset/
+
+# Uploads
+uploads/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Notebooks / scratch
+*.ipynb
+notebooks/
+
+# Logs
+*.log

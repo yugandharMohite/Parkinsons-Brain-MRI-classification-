@@ -1,0 +1,31 @@
+version: '3.9'
+
+services:
+  parkinsons-detector:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: parkinsons_inference
+    image: parkinsons-detector:latest
+    ports:
+      - "5000:5000"
+    volumes:
+      # Mount trained model (train locally, then mount into container)
+      - ./outputs:/app/outputs:ro
+      # Mount upload folder for persistence
+      - ./uploads:/app/uploads
+    environment:
+      - MODEL_PATH=/app/outputs/parkinsons_model.h5
+      - PORT=5000
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:5000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 25s
+
+networks:
+  default:
+    name: parkinsons_net
