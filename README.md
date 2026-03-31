@@ -2,7 +2,7 @@
 
 **Aim:** Detect Parkinson's disease from MRI/DaTscan images using deep learning.
 
-**CO Mapping:** CO1, CO2, CO3, CO4
+
 
 ---
 
