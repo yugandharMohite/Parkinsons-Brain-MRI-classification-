@@ -59,20 +59,7 @@ pip install -r requirements.txt
 
 This project downloads **Parkinson's Disease fMRI images** (`salmaneunus/parkinsons-disease-fmri-images`) via `kagglehub`.
 
-1. Create a free account at [kaggle.com](https://www.kaggle.com)
-2. Go to **Settings → API → Create New Token** → downloads `kaggle.json`
-3. The file looks like:
-   ```json
-   {"username": "your_name", "key": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
-   ```
-4. Place it at:
-   ```
-   Windows:   C:\Users\YourName\.kaggle\kaggle.json
-   Mac/Linux: ~/.kaggle/kaggle.json
-   ```
-   *(kagglehub reads this automatically — no extra config needed)*
 
----
 
 ## 🚀 Usage
 
