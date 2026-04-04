@@ -10,11 +10,19 @@ build/
 # Deep Learning / Data
 dataset/
 outputs/*.h5
+outputs/*.keras
 outputs/*.png
 outputs/*.jpg
 outputs/*.jpeg
 uploads/
 *.log
+
+# Environments
+mlops_env/
+venv/
+lib/
+bin/
+include/
 
 # Jupyter
 .ipynb_checkpoints/
