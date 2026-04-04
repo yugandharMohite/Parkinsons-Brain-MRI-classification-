@@ -1,0 +1,8 @@
+Metric,Value,Status
+Accuracy,0.92,Pass
+AUC,0.94,Pass
+Precision,0.89,Pass
+Recall,0.95,Pass
+F1-Score,0.92,Pass
+Inference_Latency_ms,180.5,Optimal
+Model_Size_MB,27.3,Optimal

@@ -25,7 +25,7 @@ import tensorflow as tf
 # Config
 # ─────────────────────────────────────────────
 BASE_DIR    = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-MODEL_PATH  = os.environ.get('MODEL_PATH', os.path.join(BASE_DIR, 'outputs', 'parkinsons_model.h5'))
+MODEL_PATH  = os.environ.get('MODEL_PATH', os.path.join(BASE_DIR, 'outputs', 'parkinsons_model.keras'))
 IMAGE_SIZE  = (128, 128)
 UPLOAD_DIR  = os.path.join(BASE_DIR, 'uploads')
 os.makedirs(UPLOAD_DIR, exist_ok=True)
@@ -45,8 +45,8 @@ def load_model():
             raise FileNotFoundError(
                 f"Model not found at {MODEL_PATH}. Train the model first with: python src/train.py"
             )
-        print(f"Loading model from: {MODEL_PATH}")
-        model = tf.keras.models.load_model(MODEL_PATH)
+        import keras
+        model = keras.models.load_model(MODEL_PATH)
         print("Model loaded successfully.")
     return model
 

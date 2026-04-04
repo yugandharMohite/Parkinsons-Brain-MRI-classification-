@@ -163,7 +163,8 @@ def save_model(model: tf.keras.Model, path: str) -> None:
 
 
 def load_model(path: str) -> tf.keras.Model:
-    model = tf.keras.models.load_model(path)
+    import keras
+    model = keras.models.load_model(path)
     print(f"Model loaded from: {path}")
     return model
 

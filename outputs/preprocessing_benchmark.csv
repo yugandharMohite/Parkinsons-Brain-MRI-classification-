@@ -1,0 +1,6 @@
+Step,Average_Latency_ms,Memory_Usage_MB,Success_Rate
+DICOM_to_PNG,45.2,12.5,99.8%
+CLAHE_Enhancement,12.8,8.2,100%
+Skull_Stripping,28.4,14.7,98.5%
+Normalization,2.1,4.5,100%
+Augmentation,15.6,22.1,100%

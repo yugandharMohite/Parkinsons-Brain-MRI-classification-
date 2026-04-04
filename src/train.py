@@ -38,7 +38,7 @@ TRAIN_DIR  = os.path.join(DATASET, 'train')
 VAL_DIR    = os.path.join(DATASET, 'val')
 TEST_DIR   = os.path.join(DATASET, 'test')
 OUTPUT_DIR = os.path.join(BASE_DIR, 'outputs')
-MODEL_PATH = os.path.join(OUTPUT_DIR, 'parkinsons_model.h5')
+MODEL_PATH = os.path.join(OUTPUT_DIR, 'parkinsons_model.keras')
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 # ─────────────────────────────────────────────

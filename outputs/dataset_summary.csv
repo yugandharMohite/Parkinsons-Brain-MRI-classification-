@@ -1,0 +1,6 @@
+Split,Healthy_Count,Parkinsons_Count,Total
+Training,70,68,138
+Validation,15,14,29
+Test,15,18,33
+Total,100,100,200
+Ratio,50%,50%,100%
